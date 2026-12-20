@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دعوة زفاف رُمَيْسَاء — عائلة هوشر</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Amiri & Noto Naskh Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FFFDF9',
+            cream: '#F8F2E7',
+            parchment: '#EFE5D4',
+            gold: {
+              light: '#DFC58B',
+              DEFAULT: '#B58D3D',
+              dark: '#8C6A28',
+              shimmer: '#D4AF37'
+            },
+            ink: {
+              DEFAULT: '#3A2E22',
+              muted: '#6D5C4B'
+            }
+          },
+          fontFamily: {
+            amiri: ['Amiri', 'serif'],
+            naskh: ['Noto Naskh Arabic', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Soft romantic radial background */
+    body {
+      background-color: #F6F0E4;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(223, 197, 139, 0.25) 0%, transparent 45%),
+        radial-gradient(circle at 85% 90%, rgba(181, 141, 61, 0.18) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(255, 253, 249, 0.9) 0%, transparent 70%);
+      font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+      color: #3A2E22;
+      min-height: 100vh;
+    }
+
+    /* Gold calligraphy gradient text */
+    .gold-text {
+      background: linear-gradient(135deg, #8C6A28 0%, #C59B3E 35%, #E3C77E 55%, #A67C2E 85%, #8C6A28 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 2px 6px rgba(140, 106, 40, 0.18));
+    }
+
+    /* Ornate inner border */
+    .ornate-card {
+      position: relative;
+      background: linear-gradient(180deg, #FFFDF9 0%, #FAF5EC 100%);
+      box-shadow:
+        0 20px 50px -12px rgba(74, 56, 33, 0.14),
+        0 4px 16px rgba(181, 141, 61, 0.08);
+    }
+
+    .ornate-frame {
+      position: relative;
+      border: 1px solid rgba(181, 141, 61, 0.35);
+    }
+
+    .ornate-frame::before {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(181, 141, 61, 0.22);
+      border-radius: 1.25rem;
+      pointer-events: none;
+    }
+
+    /* Subtle primary gold button shine */
+    .btn-gold {
+      background: linear-gradient(135deg, #B58D3D 0%, #CFA64F 50%, #9E782E 100%);
+      box-shadow: 0 8px 20px -4px rgba(181, 141, 61, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.05);
+      box-shadow: 0 12px 24px -4px rgba(181, 141, 61, 0.55);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    /* Toast animation */
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(16px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .toast-visible {
+      animation: toastIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Smooth gentle entrance */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up {
+      animation: fadeUp 0.9s ease-out both;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center p-3 sm:p-6">
+
+  <!-- Main Invitation Container -->
+  <main class="fade-up w-full max-w-md mx-auto">
+    <div class="ornate-card rounded-3xl p-2 sm:p-3 border border-gold/25">
+      <div class="ornate-frame rounded-2xl px-5 py-8 sm:px-7 sm:py-10 text-center overflow-hidden">
+
+        <!-- Decorative Top Floral/Arch Ornament (Inline SVG) -->
+        <div class="flex justify-center mb-3" aria-hidden="true">
+          <svg class="w-40 h-10 text-gold" viewBox="0 0 200 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 26C35 26 55 18 75 18C88 18 94 24 100 30C106 24 112 18 125 18C145 18 165 26 190 26" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+            <path d="M100 6C103 12 108 15 114 16C108 17 103 20 100 26C97 20 92 17 86 16C92 15 97 12 100 6Z" fill="currentColor" opacity="0.8"/>
+            <circle cx="62" cy="18" r="2" fill="currentColor" opacity="0.6"/>
+            <circle cx="138" cy="18" r="2" fill="currentColor" opacity="0.6"/>
+            <circle cx="42" cy="22" r="1.5" fill="currentColor" opacity="0.45"/>
+            <circle cx="158" cy="22" r="1.5" fill="currentColor" opacity="0.45"/>
+          </svg>
+        </div>
+
+        <!-- Basmala Header -->
+        <header class="mb-5">
+          <p class="font-amiri text-xl sm:text-2xl font-bold text-gold-dark tracking-wide">
+            بسم الله الرحمن الرحيم
+          </p>
+        </header>
+
+        <!-- Quranic Verse -->
+        <section class="mb-7 px-1">
+          <p class="font-amiri text-base sm:text-[17px] leading-9 text-ink/90">
+            ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾
+          </p>
+          <!-- Subtle Divider -->
+          <div class="flex items-center justify-center gap-3 mt-5" aria-hidden="true">
+            <span class="h-px w-14 bg-gradient-to-l from-gold/50 to-transparent"></span>
+            <span class="w-1.5 h-1.5 rotate-45 bg-gold/70"></span>
+            <span class="h-px w-14 bg-gradient-to-r from-gold/50 to-transparent"></span>
+          </div>
+        </section>
+
+        <!-- Invitation Message -->
+        <section class="mb-3">
+          <p class="text-base sm:text-lg text-ink-muted leading-8">
+            تتشرف <span class="font-bold text-ink">عائلة هوشر</span>
+            <br />
+            بدعوتكم لحفل زفاف ابنتهم
+          </p>
+        </section>
+
+        <!-- Bride's Name in Large Ornate Gold Calligraphy -->
+        <section class="my-5 sm:my-6">
+          <h1 class="gold-text font-amiri text-6xl sm:text-7xl font-bold leading-normal select-none py-1">
+            رُمَيْسَاء
+          </h1>
+          <div class="flex items-center justify-center gap-2 mt-1" aria-hidden="true">
+            <span class="h-px w-10 bg-gold/40"></span>
+            <svg class="w-4 h-4 text-gold/70" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L14.2 8.5L21 9.2L15.8 13.7L17.4 20.5L12 16.8L6.6 20.5L8.2 13.7L3 9.2L9.8 8.5L12 2Z"/>
+            </svg>
+            <span class="h-px w-10 bg-gold/40"></span>
+          </div>
+        </section>
+
+        <!-- Event Details Card -->
+        <section class="bg-cream/90 border border-gold/25 rounded-2xl p-4 sm:p-5 my-6 text-center shadow-inner space-y-3">
+          <!-- Date -->
+          <div class="flex items-center justify-center gap-2.5 text-ink">
+            <svg class="w-5 h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="18" rx="3" />
+              <path d="M16 2v4M8 2v4M3 10h18" />
+            </svg>
+            <span class="text-base sm:text-[17px] font-semibold">الإثنين 28 ديسمبر 2026</span>
+          </div>
+
+          <div class="h-px w-2/3 mx-auto bg-gold/15"></div>
+
+          <!-- Time -->
+          <div class="flex items-center justify-center gap-2.5 text-ink">
+            <svg class="w-5 h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" stroke-linecap="round" />
+            </svg>
+            <span class="text-base sm:text-[17px] font-semibold">على الساعة 16:00</span>
+          </div>
+
+          <div class="h-px w-2/3 mx-auto bg-gold/15"></div>
+
+          <!-- Venue -->
+          <div class="flex items-center justify-center gap-2.5 text-ink">
+            <svg class="w-5 h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M12 21s-7-5.686-7-11a7 7 0 1114 0c0 5.314-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span class="text-base sm:text-[17px] font-semibold">
+              قاعة الحفلات <span dir="ltr" class="inline-block font-bold text-gold-dark">Torino</span> — باب الوادي
+            </span>
+          </div>
+        </section>
+
+        <!-- Live Countdown Timer -->
+        <section class="mb-7" aria-label="العد التنازلي للحفل">
+          <p class="text-xs sm:text-sm text-ink-muted mb-2.5">الوقت المتبقي على موعد الفرحة</p>
+          <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-2.5" dir="ltr">
+            <div class="bg-ivory border border-gold/25 rounded-xl py-2.5 px-1 shadow-sm">
+              <div id="cd-days" class="font-amiri text-2xl sm:text-3xl font-bold text-gold-dark leading-none">00</div>
+              <div class="text-[11px] sm:text-xs text-ink-muted mt-1">أيام</div>
+            </div>
+            <div class="bg-ivory border border-gold/25 rounded-xl py-2.5 px-1 shadow-sm">
+              <div id="cd-hours" class="font-amiri text-2xl sm:text-3xl font-bold text-gold-dark leading-none">00</div>
+              <div class="text-[11px] sm:text-xs text-ink-muted mt-1">ساعات</div>
+            </div>
+            <div class="bg-ivory border border-gold/25 rounded-xl py-2.5 px-1 shadow-sm">
+              <div id="cd-minutes" class="font-amiri text-2xl sm:text-3xl font-bold text-gold-dark leading-none">00</div>
+              <div class="text-[11px] sm:text-xs text-ink-muted mt-1">دقائق</div>
+            </div>
+            <div class="bg-ivory border border-gold/25 rounded-xl py-2.5 px-1 shadow-sm">
+              <div id="cd-seconds" class="font-amiri text-2xl sm:text-3xl font-bold text-gold-dark leading-none">00</div>
+              <div class="text-[11px] sm:text-xs text-ink-muted mt-1">ثوانٍ</div>
+            </div>
+          </div>
+          <p id="countdown-done" class="hidden text-gold-dark font-bold text-base mt-2">
+            ✨ اليوم هو يوم الفرحة — ألف مبروك ✨
+          </p>
+        </section>
+
+        <!-- Closing Line -->
+        <p class="font-amiri text-lg sm:text-xl text-ink font-semibold mb-7">
+          حضوركم يسعدنا ويُتمّم فرحتنا
+        </p>
+
+        <!-- Action Buttons -->
+        <section class="space-y-3 mb-6">
+          <!-- Primary: Open Google Maps -->
+          <a
+            href="https://maps.app.goo.gl/b1CTRyJkZoPmzJdRA"
+            target="_blank"
+            rel="noopener"
+            class="btn-gold w-full flex items-center justify-center gap-2 text-white font-bold text-base py-3.5 px-5 rounded-xl"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 21s-7-5.686-7-11a7 7 0 1114 0c0 5.314-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>فتح الموقع في Google Maps</span>
+          </a>
+
+          <!-- Secondary Row: Copy Link & WhatsApp Share -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <button
+              type="button"
+              id="copy-btn"
+              onclick="copyMapLink()"
+              class="w-full flex items-center justify-center gap-2 bg-parchment hover:bg-gold/20 text-ink font-semibold text-sm sm:text-[15px] py-3 px-4 rounded-xl border border-gold/25 transition active:scale-[0.99]"
+            >
+              <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+              <span>نسخ رابط الموقع</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="shareWhatsApp()"
+              class="w-full flex items-center justify-center gap-2 bg-[#25D366]/10 hover:bg-[#25D366]/20 text-[#1A7F3C] font-semibold text-sm sm:text-[15px] py-3 px-4 rounded-xl border border-[#25D366]/30 transition active:scale-[0.99]"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.9 11.9 0 005.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.85 9.85 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.46-4.44 9.88-9.89 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              <span>مشاركة عبر WhatsApp</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Embedded Interactive Google Maps Preview -->
+        <section class="rounded-2xl overflow-hidden border border-gold/25 shadow-sm bg-cream">
+          <div class="px-3 py-2 text-xs text-ink-muted border-b border-gold/15 flex items-center justify-between">
+            <span class="font-semibold text-ink">معاينة الموقع على الخريطة</span>
+            <span dir="ltr" class="text-[11px]">Torino · Bab El Oued</span>
+          </div>
+          <iframe
+            title="موقع قاعة الحفلات Torino باب الوادي"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="w-full h-56 sm:h-60 border-0 block"
+            src="https://www.google.com/maps?q=Torino+Bab+El+Oued+Algiers&output=embed"
+          ></iframe>
+        </section>
+
+        <!-- Bottom Subtle Ornament -->
+        <div class="flex justify-center mt-6" aria-hidden="true">
+          <svg class="w-24 h-5 text-gold/60" viewBox="0 0 120 20" fill="none">
+            <path d="M5 10H46M74 10H115" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+            <path d="M60 3L63 10L60 17L57 10L60 3Z" fill="currentColor"/>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Inline Toast Notification (No alert()) -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-ink text-ivory text-sm font-medium px-5 py-2.5 rounded-full shadow-lg border border-gold/30 flex items-center gap-2 whitespace-nowrap"
+  >
+    <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toast-message">تم نسخ رابط الموقع بنجاح</span>
+  </div>
+
+  <script>
+    const MAP_URL = "https://maps.app.goo.gl/b1CTRyJkZoPmzJdRA";
+    let toastTimer = null;
+
+    /**
+     * Show a subtle inline toast confirmation
+     */
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      const toastMsg = document.getElementById("toast-message");
+      toastMsg.textContent = message;
+      toast.classList.remove("hidden", "toast-visible");
+      // Force reflow so animation replays cleanly
+      void toast.offsetWidth;
+      toast.classList.add("toast-visible");
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("toast-visible");
+      }, 2600);
+    }
+
+    /**
+     * Copy Google Maps link to clipboard using execCommand fallback
+     */
+    function copyMapLink() {
+      try {
+        const tempInput = document.createElement("textarea");
+        tempInput.value = MAP_URL;
+        tempInput.setAttribute("readonly", "");
+        tempInput.style.position = "fixed";
+        tempInput.style.opacity = "0";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, tempInput.value.length);
+        const copied = document.execCommand("copy");
+        document.body.removeChild(tempInput);
+
+        if (copied) {
+          showToast("تم نسخ رابط الموقع بنجاح");
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(MAP_URL).then(() => {
+            showToast("تم نسخ رابط الموقع بنجاح");
+          });
+        } else {
+          showToast("تعذر النسخ، يرجى فتح الرابط مباشرة");
+        }
+      } catch (err) {
+        showToast("تعذر النسخ، يرجى فتح الرابط مباشرة");
+      }
+    }
+
+    /**
+     * Open WhatsApp share with full Arabic invitation details & Google Maps link
+     */
+    function shareWhatsApp() {
+      const text = [
+        "بسم الله الرحمن الرحيم",
+        "تتشرف عائلة هوشر بدعوتكم لحفل زفاف ابنتهم: رُمَيْسَاء",
+        "📅 التاريخ: الإثنين 28 ديسمبر 2026",
+        "🕓 الساعة: 16:00",
+        "📍 المكان: قاعة الحفلات Torino — باب الوادي",
+        "حضوركم يسعدنا ويُتمّم فرحتنا.",
+        "",
+        "رابط الموقع على Google Maps:",
+        MAP_URL
+      ].join("\n");
+
+      const waUrl = "https://wa.me/?text=" + encodeURIComponent(text);
+      window.open(waUrl, "_blank", "noopener");
+    }
+
+    /**
+     * Live countdown to Monday, December 28, 2026 at 16:00 CET (+01:00)
+     */
+    function updateCountdown() {
+      const targetTime = new Date("2026-12-28T16:00:00+01:00").getTime();
+      const now = Date.now();
+      const diff = targetTime - now;
+
+      const grid = document.getElementById("countdown-grid");
+      const doneMsg = document.getElementById("countdown-done");
+
+      if (diff <= 0) {
+        grid.classList.add("hidden");
+        doneMsg.classList.remove("hidden");
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("cd-seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    // Initialize countdown immediately and update every second
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
